@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.vercel/
+.env*
+
+*.zip
+*.log
+*.bundle
+LinkedIn*.txt
+.vercel
